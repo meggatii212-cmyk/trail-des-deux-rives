@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trail des Deux Rives : inscriptions</title>
+  <meta name="description" content="Inscrivez-vous au Trail des Deux Rives : tarifs et formulaire d'inscription en ligne.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">Trail des <span>Deux Rives</span></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-burger" aria-label="Ouvrir le menu">&#9776;</label>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="evenement.html">L'événement</a>
+        <a href="programme.html">Programme</a>
+        <a href="infos-pratiques.html">Infos pratiques</a>
+        <a href="inscriptions.html" class="nav-cta active">Inscriptions</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero hero--page">
+    <div class="hero-media"><img src="images/finisher.jpg" alt="Participante avec son dossard et sa médaille de finisher"></div>
+    <div class="container hero-inner">
+      <span class="eyebrow">Inscriptions</span>
+      <h1>Rejoignez le départ</h1>
+      <p class="hero-sub">Réservez votre dossard pour le 10 km du 22 mars 2026.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="gallery-head" data-reveal>
+          <span class="eyebrow">Tarifs</span>
+          <h2>Choisissez votre dossard</h2>
+        </div>
+        <div class="price-grid">
+          <div class="price-card" data-reveal>
+            <h3>Tarif étudiant</h3>
+            <p class="amount">12 &euro;</p>
+            <p class="per">sur présentation d'un justificatif</p>
+          </div>
+          <div class="price-card featured" data-reveal data-delay="1">
+            <span class="tag">Le plus choisi</span>
+            <h3>Tarif solo</h3>
+            <p class="amount">18 &euro;</p>
+            <p class="per">dossard + puce + ravitaillements</p>
+          </div>
+          <div class="price-card" data-reveal data-delay="2">
+            <h3>Tarif duo</h3>
+            <p class="amount">32 &euro;</p>
+            <p class="per">deux dossards, un seul paiement</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight" style="background:var(--paper-2);">
+      <div class="container">
+        <div class="form-wrap">
+          <form class="form" action="#" method="post" data-reveal>
+            <h3 style="margin-bottom:18px;">Formulaire d'inscription</h3>
+            <div class="row">
+              <div class="field">
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" required>
+              </div>
+              <div class="field">
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+              <div class="field">
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" name="tel">
+              </div>
+            </div>
+            <div class="row">
+              <div class="field">
+                <label for="naissance">Date de naissance</label>
+                <input type="date" id="naissance" name="naissance" required>
+              </div>
+              <div class="field">
+                <label for="formule">Formule</label>
+                <select id="formule" name="formule" required>
+                  <option value="">Choisir&hellip;</option>
+                  <option>Tarif étudiant (12 €)</option>
+                  <option>Tarif solo (18 €)</option>
+                  <option>Tarif duo (32 €)</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="club">Club ou association (facultatif)</label>
+              <input type="text" id="club" name="club">
+            </div>
+            <div class="field">
+              <label for="message">Un message pour l'organisation&nbsp;?</label>
+              <textarea id="message" name="message"></textarea>
+            </div>
+            <div class="field">
+              <label class="consent">
+                <input type="checkbox" name="consent" required>
+                <span>J'accepte que mes données soient utilisées pour gérer mon inscription, conformément au RGPD.</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary">Valider mon inscription</button>
+          </form>
+
+          <aside class="form-aside" data-reveal data-delay="1">
+            <h3>Votre dossard comprend</h3>
+            <ul class="check-list">
+              <li>La puce de chronométrage</li>
+              <li>Les 3 ravitaillements du parcours</li>
+              <li>Le ravitaillement d'arrivée</li>
+              <li>La médaille finisher</li>
+              <li>Les photos officielles de la course</li>
+            </ul>
+            <p style="margin-top:18px; color:rgba(255,255,255,0.8); font-size:0.9rem;">Inscriptions ouvertes jusqu'au 18 mars 2026 dans la limite des dossards disponibles.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Trail des Deux Rives</p>
+          <p>10 km nature au bord de la Seine, à Nanterre. Un projet étudiant réalisé dans le cadre du Master 2 STAPS, Université Paris Nanterre.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <a href="index.html">Accueil</a>
+          <a href="evenement.html">L'événement</a>
+          <a href="programme.html">Programme</a>
+          <a href="infos-pratiques.html">Infos pratiques</a>
+          <a href="inscriptions.html">Inscriptions</a>
+        </div>
+        <div>
+          <h4>L'événement</h4>
+          <a href="infos-pratiques.html">Lieu &amp; accès</a>
+          <a href="programme.html">Horaires</a>
+          <a href="inscriptions.html">Tarifs</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Trail des Deux Rives &middot; Rida Graidia, M2 STAPS MOS, Université Paris Nanterre. Projet pédagogique, événement fictif.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

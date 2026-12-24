@@ -1,0 +1,8 @@
+# Archives de rendu (volumineuses, régénérables)
+rendu-zips/
+*.zip
+
+# Fichiers système
+Thumbs.db
+.DS_Store
+desktop.ini
